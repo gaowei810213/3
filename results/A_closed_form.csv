@@ -1,0 +1,13 @@
+graph,n,m,lambda_star,lambda_expected,k_max,delta,status
+Cycle C_6,6,6,2.0000,2.0000,2,2,PASS
+Cycle C_7,7,7,2.0000,2.0000,2,2,PASS
+Complete K_5,5,10,4.0000,4.0000,4,4,PASS
+Complete K_8,8,28,7.0000,7.0000,7,7,PASS
+"Star K_{1,5}",6,5,-0.0000,0.0000,0,1,PASS
+"Complete bipartite K_{3,3}",6,9,3.0000,3.0000,3,3,PASS
+"Complete bipartite K_{2,5}",7,10,-0.0000,0.0000,0,2,PASS
+"Complete bipartite K_{4,4}",8,16,4.0000,4.0000,4,4,PASS
+Petersen,10,15,3.0000,3.0000,3,3,PASS
+Hypercube Q_3,8,12,3.0000,3.0000,3,3,PASS
+Hypercube Q_4,16,32,4.0000,4.0000,4,4,PASS
+Random 4-regular (n=20),20,40,4.0000,4.0000,4,4,PASS
